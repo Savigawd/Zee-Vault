@@ -14,9 +14,9 @@ A unified, local-first Windows game library by **Savigawd**. Discover and organi
 ## Install
 
 1. Open the [latest release](https://github.com/Savigawd/Zee-Vault/releases/latest).
-2. Download the Windows installer (.exe), or download and extract the complete portable ZIP.
+2. Download the Windows installer (.exe).
 3. Follow the release instructions. Windows 10/11 x64 (1809 or newer); .NET 8 is bundled.
 
-The installer is unsigned. Review the release SHA-256 checksums before running.
+The installer is unsigned. Review the release SHA-256 checksum before running.
 
 This repository distributes the official Windows release binaries; source code is not included. Game ownership, installations and updates remain with their respective launchers.
